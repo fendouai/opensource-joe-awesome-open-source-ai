@@ -1,4 +1,4 @@
-# Awesome Open-Source AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Open-Source AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Link check](https://github.com/opensource-joe/awesome-open-source-AI/actions/workflows/link-check.yml/badge.svg)](https://github.com/opensource-joe/awesome-open-source-AI/actions/workflows/link-check.yml)
 
 A curated list of open-source AI projects worth reading, running, and contributing to, with an emphasis on **agentic AI**, **LLM tooling**, and the **Model Context Protocol (MCP)**.
 
@@ -32,7 +32,7 @@ AI agents that read, write, and run code. The closest analog to tools like Claud
 - [OpenHands](https://github.com/OpenHands/OpenHands) (TypeScript/Python) - open platform for AI software-development agents; active, beginner-friendly issue tracker.
 - [Aider](https://github.com/Aider-AI/aider) (Python) - AI pair programming in your terminal, tightly integrated with git.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) (Python) - agent that resolves real GitHub issues, from the SWE-bench team.
-- [Goose](https://github.com/aaif-goose/goose) (Rust) - extensible local AI agent for engineering tasks.
+- [Goose](https://github.com/block/goose) (Rust) - extensible local AI agent for engineering tasks.
 
 ## Model Context Protocol (MCP)
 
